@@ -1,0 +1,1 @@
+### [DB설계](https://github.com/Minzino/sidedish/wiki/DB%EC%84%A4%EA%B3%84)
